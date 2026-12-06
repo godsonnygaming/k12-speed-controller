@@ -1,0 +1,10 @@
+[
+  {
+    "id": "task-001",
+    "title": "Nhiệm vụ Premium 7 ngày",
+    "description": "Hoàn thành nhiệm vụ được admin công bố và gửi yêu cầu xác nhận. Không gửi mật khẩu hoặc OTP.",
+    "rewardDays": 7,
+    "url": "",
+    "active": true
+  }
+]
