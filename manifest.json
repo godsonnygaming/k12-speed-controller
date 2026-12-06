@@ -1,0 +1,68 @@
+{
+  "manifest_version": 3,
+  "name": "K12 Speed Controller",
+  "version": "1.0.0",
+  "description": "K12 Speed Controller — Release 1.0.0 with K12Online video controls, visible-page study scanner, community, rewards and configurable HTTPS server.",
+  "author": "SonnyGaming",
+  "permissions": [
+    "activeTab",
+    "downloads",
+    "scripting",
+    "storage",
+    "windows",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://k12online.vn/*",
+    "https://*.k12online.vn/*",
+    "<all_urls>",
+    "https://k12-speed-controller.vercel.app/*"
+  ],
+  "action": {
+    "default_title": "K12 Speed Controller — Mở Control Center",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://k12online.vn/*",
+        "https://*.k12online.vn/*"
+      ],
+      "js": [
+        "content/content.js"
+      ],
+      "css": [
+        "content/content.css"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "content/*"
+      ],
+      "matches": [
+        "https://k12online.vn/*",
+        "https://*.k12online.vn/*"
+      ]
+    }
+  ],
+  "minimum_chrome_version": "114",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "version_name": "1.0.0 • Release",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
