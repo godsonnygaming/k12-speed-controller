@@ -1,0 +1,74 @@
+[
+  {
+    "id": "role-admin",
+    "key": "admin",
+    "name": "Admin",
+    "icon": "♛",
+    "color": "#fbbf24",
+    "premium": true,
+    "builtin": true
+  },
+  {
+    "id": "role-vip",
+    "key": "vip",
+    "name": "VIP",
+    "icon": "✦",
+    "color": "#a78bfa",
+    "premium": true,
+    "builtin": true
+  },
+  {
+    "id": "role-creator",
+    "key": "creator",
+    "name": "Creator",
+    "icon": "◆",
+    "color": "#fb7185",
+    "premium": true,
+    "builtin": true
+  },
+  {
+    "id": "role-moderator",
+    "key": "moderator",
+    "name": "Moderator",
+    "icon": "◆",
+    "color": "#22d3ee",
+    "premium": false,
+    "builtin": true
+  },
+  {
+    "id": "role-verified",
+    "key": "verified",
+    "name": "Verified",
+    "icon": "✓",
+    "color": "#38bdf8",
+    "premium": false,
+    "builtin": true
+  },
+  {
+    "id": "role-supporter",
+    "key": "supporter",
+    "name": "Supporter",
+    "icon": "❤",
+    "color": "#f472b6",
+    "premium": false,
+    "builtin": true
+  },
+  {
+    "id": "role-tester",
+    "key": "tester",
+    "name": "Tester",
+    "icon": "⚙",
+    "color": "#a3e635",
+    "premium": false,
+    "builtin": true
+  },
+  {
+    "id": "role-user",
+    "key": "user",
+    "name": "User",
+    "icon": "●",
+    "color": "#94a3b8",
+    "premium": false,
+    "builtin": true
+  }
+]
